@@ -1,0 +1,83 @@
+[
+ {
+  "ticker": "FIG",
+  "company": "Figma",
+  "call": "buy",
+  "said": "2026-09-01",
+  "end": "2026-10-02",
+  "points": -0.1782,
+  "right": false
+ },
+ {
+  "ticker": "CRSP",
+  "company": "Crispr Therapeutics",
+  "call": "hold",
+  "said": "2026-09-02",
+  "end": "2026-10-02",
+  "points": -0.0345,
+  "right": null
+ },
+ {
+  "ticker": "VST",
+  "company": "Vistra",
+  "call": "buy",
+  "said": "2026-09-02",
+  "end": "2026-10-02",
+  "points": -0.0307,
+  "right": false
+ },
+ {
+  "ticker": "INTU",
+  "company": "Intuit",
+  "call": "hold",
+  "said": "2026-09-23",
+  "end": "2026-10-23",
+  "points": 0.2131,
+  "right": null
+ },
+ {
+  "ticker": "SMTC",
+  "company": "Semtech",
+  "call": "hold",
+  "said": "2026-10-15",
+  "end": "2026-11-16",
+  "points": -0.1993,
+  "right": null
+ },
+ {
+  "ticker": "MRNA",
+  "company": "Moderna",
+  "call": "trim",
+  "said": "2026-10-16",
+  "end": "2026-11-18",
+  "points": -0.0853,
+  "right": true
+ },
+ {
+  "ticker": "TEAM",
+  "company": "Atlassian",
+  "call": "trim",
+  "said": "2026-10-16",
+  "end": "2026-11-18",
+  "points": -0.3238,
+  "right": true
+ },
+ {
+  "ticker": "SKM",
+  "company": "SK Telecom",
+  "call": "hold",
+  "said": "2026-11-10",
+  "end": "2026-12-11",
+  "points": -0.0392,
+  "right": null
+ },
+ {
+  "ticker": "KLAR",
+  "company": "Klarna Group",
+  "call": "sell",
+  "said": "2026-11-17",
+  "end": "2026-12-17",
+  "points": 0.0756,
+  "right": false
+ }
+]
