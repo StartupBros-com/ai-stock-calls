@@ -110,7 +110,7 @@ function Score({ calls, opened }) {
           ? starts < FEW
             ? `These calls started on only ${count(starts, "day")}, so read them one at a time. It is too few to say how good the system is.`
             : `Out of ${count(marked, "marked call")}, started on ${starts} different days.`
-          : `The first results come after the close on ${date(plus(opened, days + 1))} or soon after. Until then every square is empty.`}
+          : `The first results go up on the evening of ${date(plus(opened, days + 1))} or soon after. Until then every square is empty.`}
       </p>
       <div class="pick" role="group" aria-label="How long after the call">
         ${DAYS.map((n) => html`<button type="button" aria-pressed=${n === days} onClick=${() => setDays(n)}>${n} days</button>`)}
