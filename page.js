@@ -21,10 +21,11 @@ const day = (text) =>
 const date = (text) =>
   utc(text).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 const count = (n, one, many = `${one}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
-const points = (value) => `${Math.abs(value * 100).toFixed(1)} points ${value < 0 ? "behind" : "ahead of"} the S&P\u00a0500`;
+const points = (value, fund = "the S&P\u00a0500") =>
+  `${Math.abs(value * 100).toFixed(1)} points ${value < 0 ? "behind" : "ahead of"} ${fund}`;
 const list = (words) => (words.length < 2 ? words.join("") : `${words.slice(0, -1).join(", ")} and ${words.at(-1)}`);
 
-/** The record's lines as calls, each carrying its own results, notes and replacement. */
+/** The record's lines as calls, each carrying its own industry, results, notes and replacement. */
 function read(text) {
   const calls = new Map();
   const about = new Map();
@@ -37,6 +38,7 @@ function read(text) {
     const call = calls.get(line.n) ?? about.get(line.of) ?? calls.get(line.of);
     if (!call) continue;
     about.set(line.n, call);
+    if (line.kind === "industry") call.industry = line;
     if (line.kind === "result") call.results[line.days] = line;
     if (line.kind === "note") call.notes.push(line);
   }
@@ -72,6 +74,10 @@ function Page({ calls, now, earlier, proofs, record }) {
           Since ${day(opened)}, new calls go up every evening, each with its reason. After 30 and
           90 days a call is marked against the S&P 500. No call is ever changed or taken down.
         </p>
+        <p>
+          This page opened with our latest call on each of 99 stocks and funds. 46 earlier calls that
+          we had already changed are not shown.
+        </p>
       </section>
       <${Score} calls=${calls} opened=${opened} /></div>
       <${Calls} calls=${calls} now=${now} />
@@ -99,6 +105,8 @@ function Score({ calls, opened }) {
   const [right, wrong] = [of("right"), of("wrong")];
   const marked = right.length + wrong.length;
   const starts = new Set([...right, ...wrong].map((call) => call.results[days].start)).size;
+  const held = [...right, ...wrong].map((call) => call.results[days].right_industry).filter((mark) => mark !== undefined);
+  const beat = held.filter(Boolean).length;
   const shown = LEGEND.filter(([key]) => of(key).length || key === "right" || key === "wrong");
   return html`
     <section class="score" aria-labelledby="score">
@@ -112,6 +120,12 @@ function Score({ calls, opened }) {
             : `Out of ${count(marked, "marked call")}, started on ${starts} different days.`
           : `The first results go up on the evening of ${date(plus(opened, days + 1))} or soon after. Until then every square is empty.`}
       </p>
+      ${held.length > 0 &&
+      html`<p class="beside">
+        Against a fund of each stock's industry or wider sector instead, ${beat} ${beat === 1 ? "was" : "were"} right and${" "}
+        ${held.length - beat} wrong. That takes out much of what the whole group did.
+        ${marked > held.length && ` ${count(marked - held.length, "call")} had no industry comparison.`}
+      </p>`}
       <div class="pick" role="group" aria-label="How long after the call">
         ${DAYS.map((n) => html`<button type="button" aria-pressed=${n === days} onClick=${() => setDays(n)}>${n} days</button>`)}
       </div>
@@ -178,6 +192,7 @@ function Row({ call, path }) {
         ${call.notes.map((note) => html`<p class="note"><b>Note, ${day(note.at)}:</b> ${note.text}</p>`)}
         <p class="when">
           ${said}Published ${day(call.at)}${call.model && `, written by ${call.model}`}.
+          ${call.industry && html` Industry fund: ${call.industry.fund} (${call.industry.label}).`}
           ${call.replaced && html` <a href=${`#${call.replaced.n}`}>Changed to ${call.replaced.call} on ${day(call.replaced.at)}</a>.`}
           ${call.same_bet && html` Same bet as <a href=${`#${call.replaces}`}>the call before it</a>, so it is not marked again.`}
         </p>
@@ -197,6 +212,7 @@ function Mark({ call, days }) {
   return html`<p>
     <i class=${key}></i><b>${key === "shown" ? `After ${days} days` : `${label(key)} at ${days} days`}</b>
     <span>${points(result.stock - result.sp500)}</span>
+    ${result.industry !== undefined && html`<span>${points(result.stock - result.industry, call.industry.fund)}</span>`}
   </p>`;
 }
 
@@ -253,6 +269,15 @@ const Rules = () => html`
       <div><dt>Buy</dt><dd>Right if the stock beats the S&P 500.</dd></div>
       <div><dt>Sell and trim</dt><dd>Right if the stock trails it. Trim means sell part.</dd></div>
       <div><dt>Hold</dt><dd>Never marked, because it does not bet either way. You still see how the stock did.</dd></div>
+      <div>
+        <dt>Its industry</dt>
+        <dd>
+          Each stock is also held against a fund of its industry, or of its wider sector where we have no
+          closer one, because a call can look right when a whole group moved. Yahoo Finance's label picks
+          the fund from${" "}<a href="https://github.com/StartupBros-com/ai-stock-calls#the-industry-funds">one fixed table</a>,
+          so some fits are loose. It is named here before any result. Right and wrong stay against the S&P 500.
+        </dd>
+      </div>
       <div><dt>The clock</dt><dd>Starts at the first market close after the call appears here, so the price it starts from is one you could have had too.</dd></div>
       <div><dt>The prices</dt><dd>Count dividends on both sides, and leave out trading costs and taxes. The S&P 500 is the SPY fund.</dd></div>
       <div><dt>A changed mind</dt><dd>The new call goes up beside the old one. The old one is still marked.</dd></div>
