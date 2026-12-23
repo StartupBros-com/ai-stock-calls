@@ -97,3 +97,99 @@
 {"n": 97, "at": "2026-12-23T01:53:11Z", "kind": "call", "ticker": "GOOG", "company": "Alphabet", "call": "buy", "why": "Ranked first of the stocks compared, but only on October opinions held with low confidence, with no new company news found since October 30.", "said": "2026-12-16", "same_bet": false, "ref": "95146ca2a673"}
 {"n": 98, "at": "2026-12-23T01:53:11Z", "kind": "call", "ticker": "HLIT", "company": "Harmonic", "call": "hold", "why": "Every estimate showed it trailing a broad market fund, and its booked future business shrank from $588M to $534M.", "said": "2026-12-16", "same_bet": false, "ref": "bbe27849c721"}
 {"n": 99, "at": "2026-12-23T01:53:11Z", "kind": "call", "ticker": "PGEN", "company": "Precigen", "call": "hold", "why": "Estimates were mixed, cash and investments fell from $100M to $51M in 2026, and a rival treatment for the same patients won approval on October 30.", "said": "2026-12-16", "same_bet": false, "ref": "9275f5e0f4ec"}
+{"n": 100, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 1, "label": "Software - Application", "fund": "IGV"}
+{"n": 101, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 2, "label": "Utilities", "fund": "XLU"}
+{"n": 102, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 3, "label": "Software - Application", "fund": "IGV"}
+{"n": 103, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 4, "label": "Semiconductors", "fund": "SMH"}
+{"n": 104, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 5, "label": "Biotechnology", "fund": "XBI"}
+{"n": 105, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 6, "label": "Communication Services", "fund": "XLC"}
+{"n": 106, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 7, "label": "Financial Services", "fund": "XLF"}
+{"n": 107, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 8, "label": "Semiconductors", "fund": "SMH"}
+{"n": 108, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 9, "label": "Financial Services", "fund": "XLF"}
+{"n": 109, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 10, "label": "Industrials", "fund": "XLI"}
+{"n": 110, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 11, "label": "Industrials", "fund": "XLI"}
+{"n": 111, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 12, "label": "Industrials", "fund": "XLI"}
+{"n": 112, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 13, "label": "Software - Infrastructure", "fund": "IGV"}
+{"n": 113, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 14, "label": "Healthcare", "fund": "XLV"}
+{"n": 114, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 15, "label": "Technology", "fund": "XLK"}
+{"n": 115, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 16, "label": "Software - Infrastructure", "fund": "IGV"}
+{"n": 116, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 17, "label": "Semiconductors", "fund": "SMH"}
+{"n": 117, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 18, "label": "Healthcare", "fund": "XLV"}
+{"n": 118, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 19, "label": "Healthcare", "fund": "XLV"}
+{"n": 119, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 20, "label": "Healthcare", "fund": "XLV"}
+{"n": 120, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 21, "label": "Biotechnology", "fund": "XBI"}
+{"n": 121, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 22, "label": "Consumer Defensive", "fund": "XLP"}
+{"n": 122, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 24, "label": "Healthcare", "fund": "XLV"}
+{"n": 123, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 25, "label": "Semiconductors", "fund": "SMH"}
+{"n": 124, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 26, "label": "Semiconductors", "fund": "SMH"}
+{"n": 125, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 27, "label": "Communication Services", "fund": "XLC"}
+{"n": 126, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 28, "label": "Biotechnology", "fund": "XBI"}
+{"n": 127, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 29, "label": "Healthcare", "fund": "XLV"}
+{"n": 128, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 30, "label": "Technology", "fund": "XLK"}
+{"n": 129, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 31, "label": "Semiconductors", "fund": "SMH"}
+{"n": 130, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 32, "label": "Consumer Cyclical", "fund": "XLY"}
+{"n": 131, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 33, "label": "Utilities", "fund": "XLU"}
+{"n": 132, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 35, "label": "Software - Application", "fund": "IGV"}
+{"n": 133, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 36, "label": "Semiconductor Equipment & Materials", "fund": "SMH"}
+{"n": 134, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 37, "label": "Industrials", "fund": "XLI"}
+{"n": 135, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 38, "label": "Semiconductors", "fund": "SMH"}
+{"n": 136, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 39, "label": "Semiconductors", "fund": "SMH"}
+{"n": 137, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 40, "label": "Biotechnology", "fund": "XBI"}
+{"n": 138, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 41, "label": "Semiconductors", "fund": "SMH"}
+{"n": 139, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 42, "label": "Financial Services", "fund": "XLF"}
+{"n": 140, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 43, "label": "Healthcare", "fund": "XLV"}
+{"n": 141, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 44, "label": "Software - Infrastructure", "fund": "IGV"}
+{"n": 142, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 45, "label": "Communication Services", "fund": "XLC"}
+{"n": 143, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 46, "label": "Software - Infrastructure", "fund": "IGV"}
+{"n": 144, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 47, "label": "Software - Infrastructure", "fund": "IGV"}
+{"n": 145, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 48, "label": "Biotechnology", "fund": "XBI"}
+{"n": 146, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 49, "label": "Software - Application", "fund": "IGV"}
+{"n": 147, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 50, "label": "Communication Services", "fund": "XLC"}
+{"n": 148, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 51, "label": "Healthcare", "fund": "XLV"}
+{"n": 149, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 52, "label": "Software - Application", "fund": "IGV"}
+{"n": 150, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 53, "label": "Healthcare", "fund": "XLV"}
+{"n": 151, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 54, "label": "Software - Application", "fund": "IGV"}
+{"n": 152, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 55, "label": "Consumer Cyclical", "fund": "XLY"}
+{"n": 153, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 56, "label": "Financial Services", "fund": "XLF"}
+{"n": 154, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 57, "label": "Utilities", "fund": "XLU"}
+{"n": 155, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 58, "label": "Financial Services", "fund": "XLF"}
+{"n": 156, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 59, "label": "Healthcare", "fund": "XLV"}
+{"n": 157, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 60, "label": "Healthcare", "fund": "XLV"}
+{"n": 158, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 61, "label": "Technology", "fund": "XLK"}
+{"n": 159, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 62, "label": "Semiconductors", "fund": "SMH"}
+{"n": 160, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 63, "label": "Software - Application", "fund": "IGV"}
+{"n": 161, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 64, "label": "Software - Application", "fund": "IGV"}
+{"n": 162, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 65, "label": "Software - Infrastructure", "fund": "IGV"}
+{"n": 163, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 66, "label": "Technology", "fund": "XLK"}
+{"n": 164, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 67, "label": "Utilities", "fund": "XLU"}
+{"n": 165, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 68, "label": "Technology", "fund": "XLK"}
+{"n": 166, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 69, "label": "Semiconductors", "fund": "SMH"}
+{"n": 167, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 70, "label": "Semiconductors", "fund": "SMH"}
+{"n": 168, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 71, "label": "Software - Infrastructure", "fund": "IGV"}
+{"n": 169, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 72, "label": "Semiconductors", "fund": "SMH"}
+{"n": 170, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 73, "label": "Industrials", "fund": "XLI"}
+{"n": 171, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 74, "label": "Technology", "fund": "XLK"}
+{"n": 172, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 75, "label": "Financial Services", "fund": "XLF"}
+{"n": 173, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 76, "label": "Industrials", "fund": "XLI"}
+{"n": 174, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 77, "label": "Semiconductors", "fund": "SMH"}
+{"n": 175, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 78, "label": "Semiconductors", "fund": "SMH"}
+{"n": 176, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 79, "label": "Healthcare", "fund": "XLV"}
+{"n": 177, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 80, "label": "Utilities", "fund": "XLU"}
+{"n": 178, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 81, "label": "Technology", "fund": "XLK"}
+{"n": 179, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 82, "label": "Industrials", "fund": "XLI"}
+{"n": 180, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 83, "label": "Semiconductor Equipment & Materials", "fund": "SMH"}
+{"n": 181, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 84, "label": "Technology", "fund": "XLK"}
+{"n": 182, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 85, "label": "Semiconductors", "fund": "SMH"}
+{"n": 183, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 86, "label": "Communication Services", "fund": "XLC"}
+{"n": 184, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 87, "label": "Semiconductors", "fund": "SMH"}
+{"n": 185, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 88, "label": "Semiconductors", "fund": "SMH"}
+{"n": 186, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 89, "label": "Consumer Cyclical", "fund": "XLY"}
+{"n": 187, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 90, "label": "Industrials", "fund": "XLI"}
+{"n": 188, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 91, "label": "Energy", "fund": "XLE"}
+{"n": 189, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 92, "label": "Energy", "fund": "XLE"}
+{"n": 190, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 93, "label": "Technology", "fund": "XLK"}
+{"n": 191, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 94, "label": "Industrials", "fund": "XLI"}
+{"n": 192, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 96, "label": "Industrials", "fund": "XLI"}
+{"n": 193, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 97, "label": "Communication Services", "fund": "XLC"}
+{"n": 194, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 98, "label": "Technology", "fund": "XLK"}
+{"n": 195, "at": "2026-12-23T02:30:48Z", "kind": "industry", "of": 99, "label": "Biotechnology", "fund": "XBI"}

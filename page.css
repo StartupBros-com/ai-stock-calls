@@ -187,6 +187,10 @@ i.unpriced {
   border-style: dashed;
 }
 
+.beside {
+  margin-top: 12px;
+}
+
 .squares {
   display: grid;
   gap: 14px;
