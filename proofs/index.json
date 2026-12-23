@@ -1,10 +1,16 @@
 [
  {
   "lines": 99,
-  "file": "proofs/99.ots"
+  "file": "proofs/99.ots",
+  "block": 981260,
+  "hash": "00000000000000000000e0d7807078bbddbc551c1b5f9ab4f5cfcb76d1c66d15",
+  "time": "2026-12-23T02:16:05+00:00"
  },
  {
   "lines": 195,
-  "file": "proofs/195.ots"
+  "file": "proofs/195.ots",
+  "block": 981263,
+  "hash": "000000000000000000020f68411ecfa154186562c617ce69ddf668625cb2da2a",
+  "time": "2026-12-23T02:36:44+00:00"
  }
 ]
