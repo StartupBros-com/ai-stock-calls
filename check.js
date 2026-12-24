@@ -7,8 +7,8 @@ const MAGIC = 31; // bytes of file header before the version
 const SHA256 = 0x08;
 const BITCOIN = "0588960d73d71901";
 const EXPLORER = "https://blockstream.info/api";
-/** How far a line's own date may run ahead of the block that holds it. Bitcoin takes hours; a
-    fingerprint service that is down takes until a later evening. */
+/** How far a line's own date may run ahead of the block that holds it before the reader is told.
+    Bitcoin takes hours; a fingerprint service that is down takes until a later evening. */
 const SLACK_DAYS = 3;
 
 /** The record is not what was dated. Any other error means the check could not be made. */
@@ -97,9 +97,19 @@ export function firstLines(bytes, count) {
   return bytes.subarray(0, end);
 }
 
+/** Which lines, in words, have a date their block cannot show. */
+const early = (numbers) => {
+  const [first, last] = [numbers[0], numbers.at(-1)];
+  if (first === last) return `Line ${first} carries an earlier date`;
+  const every = numbers.length === last - first + 1;
+  return `${every ? "Lines" : `${numbers.length} of lines`} ${first} to ${last} carry earlier dates`;
+};
+
 /**
- * Check one proof against the record. Answers `{ lines, time, height, id }`, or throws. The lines
- * after `before`, which no earlier proof covers, must not claim a date well ahead of their block.
+ * Check one proof against the record. Answers `{ lines, time, height, id }`, or throws. `late` is
+ * there too when lines after `before`, which no earlier proof covers, claim a date well ahead of
+ * their block. A fingerprint stored late looks like that, and so would a backdated line, so the
+ * page says only what the block shows.
  */
 export async function check(proof, record, before = 0) {
   const { file, blocks } = await readProof(new Uint8Array(await ask(proof.file, "arrayBuffer")));
@@ -113,10 +123,12 @@ export async function check(proof, record, before = 0) {
   const block = await ask(`${EXPLORER}/block/${id.trim()}`, "json");
   if (block.merkle_root !== root) throw new Mismatch(`Bitcoin block ${height} does not hold the fingerprint`);
   const added = new TextDecoder().decode(covered.subarray(firstLines(record, before).length));
+  const late = [];
   for (const line of added.trimEnd().split("\n").map((row) => JSON.parse(row))) {
-    if (!(block.timestamp * 1000 - Date.parse(line.at) <= SLACK_DAYS * 86_400_000)) {
-      throw new Mismatch(`Line ${line.n} gives a date days before Bitcoin first held it`);
-    }
+    const ahead = block.timestamp * 1000 - Date.parse(line.at);
+    if (Number.isNaN(ahead)) throw new Mismatch(`Line ${line.n} gives no date`);
+    if (ahead > SLACK_DAYS * 86_400_000) late.push(line.n);
   }
-  return { lines: proof.lines, time: new Date(block.timestamp * 1000).toISOString(), height, id: id.trim() };
+  const time = new Date(block.timestamp * 1000).toISOString();
+  return { lines: proof.lines, time, height, id: id.trim(), ...(late.length && { late: early(late) }) };
 }
