@@ -328,6 +328,7 @@ function Dates({ proofs, record, total }) {
               <b>Lines 1 to ${row.lines}</b> existed by ${day(row.time)}:
               <a href=${`https://blockstream.info/block/${row.id}`}>Bitcoin block ${row.height.toLocaleString("en-US")}</a>
               holds their fingerprint.
+              ${row.late && html` <b>${row.late}</b>, but can only be shown to exist by ${day(row.time)}.`}
             </li>`,
           )}
         </ul>`}
